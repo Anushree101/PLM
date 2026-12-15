@@ -10,17 +10,6 @@ A Product Lifecycle Management tool for Berrylush that tracks every style from i
 
 **PRD:** https://docs.google.com/document/d/1w4_Spb182HPQPPyogXKuz6MoaM8nHqRUIBT_vi3HWLQ/edit?usp=sharing
 
-## Test logins
-
-| Role | Email | Password |
-|---|---|---|
-| Designer | designer@berrylush.test | Berry@Design1 |
-| Head of Design | hod@berrylush.test | Berry@Head2 |
-| Production | production@berrylush.test | Berry@Prod3 |
-| Finance | finance@berrylush.test | Berry@Fin4 |
-| Founder | founder@berrylush.test | Berry@Found5 |
-| Growth | growth@berrylush.test | Berry@Grow6 |
-
 ## What it does
 
 - **Workflow:** Idea, Design brief, Brief approval, Sampling, Sample approval, Costing, Costing approval, PO, In production, QC, Ready to launch, Live. Styles can also be put On hold or Rejected, with a reason, and revived later.
