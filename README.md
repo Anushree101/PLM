@@ -68,4 +68,4 @@ Google Sheets (database), Google Apps Script (backend and web app), HTML/JS (fro
 
 ## Not included yet
 
-Cost breakup, PO value and dates, production dates, launch channels and SKUs, drag-and-drop board, live Google Trends data, and stuck-style alerts for Production and Finance.
+Cost breakup, PO value and dates, production dates, launch channels and SKUs, drag-and-drop board, live Google Trends data.
