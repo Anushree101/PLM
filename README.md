@@ -4,11 +4,11 @@ A Product Lifecycle Management tool for Berrylush that tracks every style from i
 
 **Live tool:** https://sites.google.com/view/berrylush-plm/home
 
-**Dashboard:** https://datastudio.google.com/reporting/d4ef188b-b631-4155-ae89-6a161ac46a0e/page/page_12345/edit
+**Dashboard:** https://datastudio.google.com/reporting/d4ef188b-b631-4155-ae89-6a161ac46a0e
 
 **Database (view only):** https://docs.google.com/spreadsheets/d/1U4jTORY_00qSWyqzb5J2F9Zj9prqBpc9deZdtP8VVBI/edit?gid=1722169714#gid=1722169714
 
-**PRD:** https://docs.google.com/document/d/1w4_Spb182HPQPPyogXKuz6MoaM8nHqRUIBT_vi3HWLQ/edit?tab=t.0
+**PRD:** https://docs.google.com/document/d/1w4_Spb182HPQPPyogXKuz6MoaM8nHqRUIBT_vi3HWLQ/edit?usp=sharing
 
 ## Test logins
 
